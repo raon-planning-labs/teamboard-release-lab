@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#282724">
+  <title>프로젝트 업무실 · 라온 시험 화면</title>
+  <link rel="stylesheet" href="./desk.css">
+  <script type="module" src="./desk.js"></script>
+</head>
+<body>
+  <aside class="rail">
+    <div class="signature"><span aria-hidden="true">◩</span><strong>라온기획</strong></div>
+    <nav aria-label="주 메뉴"><a href="#board" id="home-link" aria-current="page"><span aria-hidden="true">▤</span> 프로젝트</a></nav>
+    <p>배포 시험실</p>
+  </aside>
+  <main id="board">
+    <header><div><p class="label">라온 팀보드</p><h1 id="desk-name">프로젝트 업무실</h1></div><span class="tag">가상 자료</span></header>
+    <section aria-labelledby="wall-heading">
+      <div class="heading"><h2 id="wall-heading">회사 추진 프로젝트</h2><span id="count"></span></div>
+      <p id="message" role="status">시험 화면을 불러오는 중입니다.</p>
+      <div class="folders" id="cards"></div>
+    </section>
+    <section id="work-list" aria-labelledby="work-heading" hidden><div class="heading"><h2 id="work-heading">확인할 업무</h2></div><div id="work-items"></div></section>
+    <footer>배포 검증용 예시 자료 · 한국시간 기준</footer>
+  </main>
+  <dialog id="detail" aria-labelledby="detail-name"><div class="detail-head"><p class="label">프로젝트 원본</p><button id="close" aria-label="상세 닫기">닫기</button></div><h2 id="detail-name"></h2><div id="detail-content"></div></dialog>
+</body>
+</html>
